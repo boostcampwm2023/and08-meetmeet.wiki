@@ -11,3 +11,9 @@
 # 트러블슈팅
 
 # 회의록
+
+# 기획
+* [프로젝트 소개서]()
+* [기능정의서](https://www.figma.com/file/eylSOsOSmhctNtNpyFTNZe/Android-MeetMeet?type=design&node-id=91%3A2034&mode=design&t=3PlJZqTvxpVB6CEZ-1)
+* [프로토타입](https://www.figma.com/file/eylSOsOSmhctNtNpyFTNZe/Android-MeetMeet?type=design&node-id=0%3A1&mode=design&t=hv4BK0Z1LrrJ7lof-1)
+* [ERD](https://whimsical.com/erd-2J4HA9fUpb8cxaBooGLfrt)
