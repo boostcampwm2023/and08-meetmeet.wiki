@@ -16,6 +16,24 @@
 
 # 📋회의록
 
+## 스크럼 회의
+
+## 스프린트 회의
+
+## 밋밋 회의
+
+### 공통
+* [기능 정의](https://github.com/boostcampwm2023/and08-meetmeet/wiki/기능정의를-해보자.)
+* [기획 정의](https://github.com/boostcampwm2023/and08-meetmeet/wiki/기획-정의)
+* [달력 동기화에 대한 방향 설정](https://github.com/boostcampwm2023/and08-meetmeet/wiki/달력-동기화에-대한-방향-설정)
+* [20231116 간단한 회의](https://github.com/boostcampwm2023/and08-meetmeet/wiki/20231116-간단한-회의)
+
+### BackEnd
+
+### Android
+
+
+
 # 기획
 * [프로젝트 소개서](https://github.com/boostcampwm2023/and08-meetmeet/wiki/프로젝트-소개)
 * [기능정의서](https://www.figma.com/file/eylSOsOSmhctNtNpyFTNZe/Android-MeetMeet?type=design&node-id=91%3A2034&mode=design&t=3PlJZqTvxpVB6CEZ-1)
