@@ -29,9 +29,11 @@
 * [20231116 간단한 회의](https://github.com/boostcampwm2023/and08-meetmeet/wiki/20231116-간단한-회의)
 
 ### BackEnd
+* [프로젝트 사전 회의](https://github.com/boostcampwm2023/and08-meetmeet/wiki/%5BBE%5D-사전-회의)
+* [험난한 ERD](https://github.com/boostcampwm2023/and08-meetmeet/wiki/%5BBE%5D-험난한-ERD)
 
 ### Android
-
+* [예외처리를 어디서 할 것인가](https://github.com/boostcampwm2023/and08-meetmeet/wiki/%5BAnd%5D-예외처리는-어디서-할-것-인가%3F)
 
 
 # 기획
