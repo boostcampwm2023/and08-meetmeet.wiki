@@ -6,19 +6,19 @@
 
 # 📔회고
 
-### 팀 회고
+## 팀 회고
 
-### 개인 회고
-- K004 김근범
-* [시작은 미약하지만 끝은 창대할까...?](https://github.com/boostcampwm2023/and08-meetmeet/wiki/시작은-미약하지만…-끝은-창대할까%3F%3F)
-* [속력 보다는 방향...](https://github.com/boostcampwm2023/and08-meetmeet/wiki/속력-보다는-방향...)
-- K016 박찬민
+## 개인 회고
+### K004 김근범
+ * [시작은 미약하지만 끝은 창대할까...?](https://github.com/boostcampwm2023/and08-meetmeet/wiki/시작은-미약하지만…-끝은-창대할까%3F%3F)
+ * [속력 보다는 방향...](https://github.com/boostcampwm2023/and08-meetmeet/wiki/속력-보다는-방향...)
+### K016 박찬민
 
-- K032 이해림
+### K032 이해림
 
-- J153 차세찬
+### J153 차세찬
 
-- J156 최다정
+### J156 최다정
 
 
 # 👨‍🏫멘토링 회의록
@@ -26,17 +26,17 @@
 * [2주차 멘토링 회의록](https://github.com/boostcampwm2023/and08-meetmeet/wiki/2주차-멘토링-회의록)
 
 # 💻개발일지
-- K004 김근범
+### K004 김근범
 * [키 관리](https://github.com/boostcampwm2023/and08-meetmeet/wiki/키-관리)
 * [책임 분리에 관하여](https://github.com/boostcampwm2023/and08-meetmeet/wiki/책임-분리에-관하여)
 * [뷰모델이 얼마나 알고 있어야 할까?](https://github.com/boostcampwm2023/and08-meetmeet/wiki/뷰모델이-얼마나-알고-있어야-할까%3F)
-- K016 박찬민
+### K016 박찬민
 
-- K032 이해림
+### K032 이해림
 
-- J153 차세찬
+### J153 차세찬
 
-- J156 최다정
+### J156 최다정
 
 # 💡트러블슈팅
 
