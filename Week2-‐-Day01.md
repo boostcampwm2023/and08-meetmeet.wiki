@@ -44,39 +44,7 @@
 
 → 이슈-테스크를 2단위로 나누자
 
-### 2. 앱 로고
-
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/9233c273-517e-46d5-83eb-f6e2b7bb0125/c37d2a08-f9f7-4e0d-afd0-b71e701fd047/Untitled.png)
-
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/9233c273-517e-46d5-83eb-f6e2b7bb0125/74b9f446-5dd3-4f24-8e93-e1911f0edcd2/Untitled.png)
-
-🍄
-
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/9233c273-517e-46d5-83eb-f6e2b7bb0125/c4144bf4-5ba5-4419-912d-567f119f19e3/Untitled.png)
-
-🍄
-
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/9233c273-517e-46d5-83eb-f6e2b7bb0125/c3ec4627-6212-409f-aa35-559d89a7417c/Untitled.png)
-
-![meetmeet-high-resolution-logo (1).png](https://prod-files-secure.s3.us-west-2.amazonaws.com/9233c273-517e-46d5-83eb-f6e2b7bb0125/48574357-342f-4bed-9a37-9292736767d2/meetmeet-high-resolution-logo_(1).png)
-
-🍄
-
-![IMG_2604.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/9233c273-517e-46d5-83eb-f6e2b7bb0125/0042149e-b18f-45da-a91f-409c59db241b/IMG_2604.png)
-
-🍄🍄
-
-![meetmeet-high-resolution-logo.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/9233c273-517e-46d5-83eb-f6e2b7bb0125/93f0dfb2-e672-485c-a7fd-9c8b488ccc1e/meetmeet-high-resolution-logo.png)
-
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/9233c273-517e-46d5-83eb-f6e2b7bb0125/2dac34f7-e83b-484f-b52e-348856b6e1da/Untitled.png)
-
-🍄
-
-![IMG_2604.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/9233c273-517e-46d5-83eb-f6e2b7bb0125/0042149e-b18f-45da-a91f-409c59db241b/IMG_2604.png)
-
-🍄🍄
-
-![meetmeet-high-resolution-logo.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/9233c273-517e-46d5-83eb-f6e2b7bb0125/93f0dfb2-e672-485c-a7fd-9c8b488ccc1e/meetmeet-high-resolution-logo.png)
+### 2. 앱 로고 만든 것 검사
 
 ### 3. 알림
 
