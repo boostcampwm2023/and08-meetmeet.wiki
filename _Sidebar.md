@@ -1,16 +1,18 @@
-# 컨벤션
+# ⚽️협업 룰
+* [그라운드룰](https://github.com/boostcampwm2023/and08-meetmeet/wiki/그라운드-룰)
+* [Github 컨벤션](https://github.com/boostcampwm2023/and08-meetmeet/wiki/Github--컨벤션)
+### 코딩 컨벤션
+* [Android 코딩 컨벤션](https://github.com/boostcampwm2023/and08-meetmeet/wiki/%5BAndroid%5D-코딩-컨벤션) 
 
-# 개인 회고
+# 📔개인 회고
 
-# 그라운드 룰
+# 👨‍🏫멘토링 회의록
 
-# 멘토링 회의록
+# 💻개발일지
 
-# 개발일지
+# 💡트러블슈팅
 
-# 트러블슈팅
-
-# 회의록
+# 📋회의록
 
 # 기획
 * [프로젝트 소개서](https://github.com/boostcampwm2023/and08-meetmeet/wiki/프로젝트-소개)
