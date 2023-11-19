@@ -17,8 +17,18 @@
 # 📋회의록
 
 ## 스크럼 회의
+- [Week1 - Day01](https://github.com/boostcampwm2023/and08-meetmeet/wiki/Week1-%E2%80%90-Day01)
+- [Week1 - Day02](https://github.com/boostcampwm2023/and08-meetmeet/wiki/Week1-%E2%80%90-Day02)
+- [Week1 - Day03](https://github.com/boostcampwm2023/and08-meetmeet/wiki/Week1-%E2%80%90-Day03)
+- [Week1 - Day04](https://github.com/boostcampwm2023/and08-meetmeet/wiki/Week1-%E2%80%90-Day04)
+- [Week2 - Day01](https://github.com/boostcampwm2023/and08-meetmeet/wiki/Week2-%E2%80%90-Day01)
+- [Week2 - Day02](https://github.com/boostcampwm2023/and08-meetmeet/wiki/Week2-%E2%80%90-Day02)
+- [Week2 - Day03](https://github.com/boostcampwm2023/and08-meetmeet/wiki/Week2-%E2%80%90-Day03)
+- [Week2 - Day04](https://github.com/boostcampwm2023/and08-meetmeet/wiki/Week2-%E2%80%90-Day04)
+
 
 ## 스프린트 회의
+- [2주차 스프린트 회의](https://github.com/boostcampwm2023/and08-meetmeet/wiki/2주차-스프린트-회의)
 
 ## 밋밋 회의
 
