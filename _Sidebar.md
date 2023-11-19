@@ -7,6 +7,8 @@
 # 📔개인 회고
 
 # 👨‍🏫멘토링 회의록
+* [1주차 멘토링 회의록](https://github.com/boostcampwm2023/and08-meetmeet/wiki/1주차-멘토링-회의록)
+* [2주차 멘토링 회의록](https://github.com/boostcampwm2023/and08-meetmeet/wiki/2주차-멘토링-회의록)
 
 # 💻개발일지
 
