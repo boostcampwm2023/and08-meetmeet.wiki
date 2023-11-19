@@ -5,12 +5,31 @@
 * [Android 코딩 컨벤션](https://github.com/boostcampwm2023/and08-meetmeet/wiki/%5BAndroid%5D-코딩-컨벤션) 
 
 # 📔개인 회고
+### K004 김근범
+
+### K016 박찬민
+
+### K032 이해림
+
+### J153 차세찬
+
+### 156 최다정
+
 
 # 👨‍🏫멘토링 회의록
 * [1주차 멘토링 회의록](https://github.com/boostcampwm2023/and08-meetmeet/wiki/1주차-멘토링-회의록)
 * [2주차 멘토링 회의록](https://github.com/boostcampwm2023/and08-meetmeet/wiki/2주차-멘토링-회의록)
 
 # 💻개발일지
+### K004 김근범
+
+### K016 박찬민
+
+### K032 이해림
+
+### J153 차세찬
+
+### 156 최다정
 
 # 💡트러블슈팅
 
