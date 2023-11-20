@@ -69,6 +69,7 @@
 
 ## 스프린트 회의
 - [2주차 스프린트 회의](https://github.com/boostcampwm2023/and08-meetmeet/wiki/2주차-스프린트-회의)
+- [3주차 스프린트 회의](https://github.com/boostcampwm2023/and08-meetmeet/wiki/3주차-스프린트-회의)
 
 ## 밋밋 회의
 
