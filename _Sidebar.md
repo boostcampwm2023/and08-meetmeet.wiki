@@ -14,7 +14,8 @@
  * [시작은 미약하지만 끝은 창대할까...?](https://github.com/boostcampwm2023/and08-meetmeet/wiki/시작은-미약하지만…-끝은-창대할까%3F%3F)
  * [속력 보다는 방향...](https://github.com/boostcampwm2023/and08-meetmeet/wiki/속력-보다는-방향...)
 ### K016 박찬민
-
+ * [1주차 회고](https://github.com/boostcampwm2023/and08-meetmeet/wiki/K016-개인-회고록#1주차-회고)
+ * [2주차 회고](https://github.com/boostcampwm2023/and08-meetmeet/wiki/K016-개인-회고록#2주차-회고)
 ### K032 이해림
 
 ### J153 차세찬
