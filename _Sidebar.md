@@ -78,6 +78,9 @@
 * [기획 정의](https://github.com/boostcampwm2023/and08-meetmeet/wiki/기획-정의)
 * [달력 동기화에 대한 방향 설정](https://github.com/boostcampwm2023/and08-meetmeet/wiki/달력-동기화에-대한-방향-설정)
 * [20231116 간단한 회의](https://github.com/boostcampwm2023/and08-meetmeet/wiki/20231116-간단한-회의)
+* [자동 로그인에 대한 API는?](https://github.com/boostcampwm2023/and08-meetmeet/wiki/20231116-간단한-회의)
+* [일정 시간 저장은 어떻게 할 것인가?](https://github.com/boostcampwm2023/and08-meetmeet/wiki/일정-시간-저장은-어떻게-할-것인가%3F)
+* [사진 용량 제한은 어떻게 처리할까?](https://github.com/boostcampwm2023/and08-meetmeet/wiki/사진-용량-제한은-어떻게-처리할까%3F)
 
 ### BackEnd
 * [프로젝트 사전 회의](https://github.com/boostcampwm2023/and08-meetmeet/wiki/%5BBE%5D-사전-회의)
