@@ -45,7 +45,7 @@ https://developer.android.com/kotlin/style-guide?hl=ko
 - compose compiler 버전 : 1.5.2
 - jvm 버전 : 1.8
 - wrap column limit : **100** (기본값)
-- minSDK : **28**
+- minSDK : **26**
 - targetSDK : **34**
 - Single Import
 - Api key local properties로 관리
