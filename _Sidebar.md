@@ -66,6 +66,7 @@
 - [Week2 - Day03](https://github.com/boostcampwm2023/and08-meetmeet/wiki/Week2-%E2%80%90-Day03)
 - [Week2 - Day04](https://github.com/boostcampwm2023/and08-meetmeet/wiki/Week2-%E2%80%90-Day04)
 - [Week3 - Day01](https://github.com/boostcampwm2023/and08-meetmeet/wiki/Week3-%E2%80%90-Day01)
+- [Week3 - Day02](https://github.com/boostcampwm2023/and08-meetmeet/wiki/Week3-%E2%80%90-Day02)
 
 
 ## 스프린트 회의
