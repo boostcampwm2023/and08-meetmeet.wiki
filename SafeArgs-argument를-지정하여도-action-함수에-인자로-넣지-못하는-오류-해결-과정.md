@@ -124,3 +124,6 @@ private fun navigateToProfileSettingFragment() {
 ```
 
 - 무사히 빌드가 되고 테스트 결과 !!! 성공적으로 화면 전환이 되고 인자도 잘 전달된다!!
+
+### 추가사항
+확인해 본 결과 전달 인자에 default Value를 넣으면 위의 방법을 사용해야 하고 default Value를 빼야하면 바로 넣을 수 있다.
