@@ -93,7 +93,7 @@
 
 ### Android
 * [예외처리를 어디서 할 것인가](https://github.com/boostcampwm2023/and08-meetmeet/wiki/%5BAnd%5D-예외처리는-어디서-할-것-인가%3F)
-
+* [Android minSdk 변경](https://github.com/boostcampwm2023/and08-meetmeet/wiki/%EC%95%88%EB%93%9C%EB%A1%9C%EC%9D%B4%EB%93%9C-minSdk-%EB%B3%80%EA%B2%BD)
 
 # 기획
 * [프로젝트 소개서](https://github.com/boostcampwm2023/and08-meetmeet/wiki/프로젝트-소개)
