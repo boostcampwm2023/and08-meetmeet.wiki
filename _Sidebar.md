@@ -15,6 +15,7 @@
 ### K004 김근범
  * [시작은 미약하지만 끝은 창대할까...?](https://github.com/boostcampwm2023/and08-meetmeet/wiki/시작은-미약하지만…-끝은-창대할까%3F%3F)
  * [속력 보다는 방향...](https://github.com/boostcampwm2023/and08-meetmeet/wiki/속력-보다는-방향...)
+ * [꾸준히 매일매일](https://github.com/boostcampwm2023/and08-meetmeet/wiki/%EA%BE%B8%EC%A4%80%ED%9E%88-%EB%A7%A4%EC%9D%BC%EB%A7%A4%EC%9D%BC)
 ### K016 박찬민
  * [1주차 회고](https://github.com/boostcampwm2023/and08-meetmeet/wiki/K016-개인-회고록#1주차-회고)
  * [2주차 회고](https://github.com/boostcampwm2023/and08-meetmeet/wiki/K016-개인-회고록#2주차-회고)
