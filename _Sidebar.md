@@ -27,6 +27,11 @@
 ### J153 차세찬
 
 ### J156 최다정
+* [1주차 회고](https://github.com/boostcampwm2023/and08-meetmeet/wiki/J156-개인-회고#1주차-회고)
+* [2주차 회고](https://github.com/boostcampwm2023/and08-meetmeet/wiki/J156-개인-회고#2주차-회고)
+* [3주차 회고](https://github.com/boostcampwm2023/and08-meetmeet/wiki/J156-개인-회고#3주차-회고)
+* [4주차 회고](https://github.com/boostcampwm2023/and08-meetmeet/wiki/J156-개인-회고#4주차-회고)
+* [5주차 회고](https://github.com/boostcampwm2023/and08-meetmeet/wiki/J156-개인-회고#5주차-회고)
 
 
 # 👨‍🏫멘토링 회의록
