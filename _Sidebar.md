@@ -41,6 +41,7 @@
 * [2주차 멘토링 회의록](https://github.com/boostcampwm2023/and08-meetmeet/wiki/2주차-멘토링-회의록)
 * [3주차 멘토링 회의록](https://github.com/boostcampwm2023/and08-meetmeet/wiki/3주차-멘토링-회의록)
 * [4주차 멘토링 회의록](https://github.com/boostcampwm2023/and08-meetmeet/wiki/Week4-%EB%A9%98%ED%86%A0%EB%A7%81-%EC%9D%BC%EC%A7%80)
+* [5주차 멘토링 회의록](https://github.com/boostcampwm2023/and08-meetmeet/wiki/5주차-멘토링-회의록)
 
 # 💻개발일지
 ### K004 김근범
