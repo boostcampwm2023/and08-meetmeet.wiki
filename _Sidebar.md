@@ -10,6 +10,8 @@
 * [Week1](https://github.com/boostcampwm2023/and08-meetmeet/wiki/%5B팀회고%5D-Week1)
 * [Week2](https://github.com/boostcampwm2023/and08-meetmeet/wiki/%5B팀회고%5D-Week2)
 * [Week3](https://github.com/boostcampwm2023/and08-meetmeet/wiki/%5B팀회고%5D-Week3)
+* [Week4](https://github.com/boostcampwm2023/and08-meetmeet/wiki/%5B팀회고%5D-Week4)
+* [Week5](https://github.com/boostcampwm2023/and08-meetmeet/wiki/%5B팀회고%5D-Week5)
 
 ## 개인 회고
 ### K004 김근범
