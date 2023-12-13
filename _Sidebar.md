@@ -49,7 +49,7 @@
 # 💻개발일지
 ### Android
 * [빠르게 개발하면서 일관된 코드 유지하기](https://github.com/boostcampwm2023/and08-meetmeet/wiki/빠르게-개발하면서-일관된-코드-유지하기)
-* [오프라인에서 사용할 수 있는 기능은?](https://github.com/boostcampwm2023/and08-meetmeet/wiki/오프라인에서-사용할-수-있는-기능은?)
+* [오프라인에서 사용할 수 있는 기능은?](https://github.com/boostcampwm2023/and08-meetmeet/wiki/오프라인에서-사용할-수-있는-기능은3F)
 ### K004 김근범
 * [키 관리](https://github.com/boostcampwm2023/and08-meetmeet/wiki/키-관리)
 * [책임 분리에 관하여](https://github.com/boostcampwm2023/and08-meetmeet/wiki/책임-분리에-관하여)
