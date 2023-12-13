@@ -55,7 +55,7 @@
 * [책임 분리에 관하여](https://github.com/boostcampwm2023/and08-meetmeet/wiki/책임-분리에-관하여)
 * [뷰모델이 얼마나 알고 있어야 할까?](https://github.com/boostcampwm2023/and08-meetmeet/wiki/뷰모델이-얼마나-알고-있어야-할까%3F)
 ### K016 박찬민
-
+* [Fragment 재사용](https://github.com/boostcampwm2023/and08-meetmeet/wiki/Fragment-재사용)
 ### K032 이해림
 
 ### J153 차세찬
