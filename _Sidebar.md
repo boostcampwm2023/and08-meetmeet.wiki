@@ -28,7 +28,8 @@
  * [4주차 회고](https://github.com/boostcampwm2023/and08-meetmeet/wiki/K016-개인-회고록#4주차-회고)
  * [5주차 회고](https://github.com/boostcampwm2023/and08-meetmeet/wiki/K016-개인-회고록#5주차-회고)
 ### K032 이해림
-
+ * [1주차 회고우](https://github.com/boostcampwm2023/and08-meetmeet/wiki/K032-개인-회고록#1주차-회고우)
+ * [2주차 회고우](https://github.com/boostcampwm2023/and08-meetmeet/wiki/K032-개인-회고록#2주차-회고우)
 ### J153 차세찬
 
 ### J156 최다정
