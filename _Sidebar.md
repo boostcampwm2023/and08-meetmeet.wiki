@@ -47,6 +47,8 @@
 * [5주차 멘토링 회의록](https://github.com/boostcampwm2023/and08-meetmeet/wiki/5주차-멘토링-회의록)
 
 # 💻개발일지
+### Android
+* [빠르게 개발하면서 일관된 코드 유지하기](https://github.com/boostcampwm2023/and08-meetmeet/wiki/빠르게-개발하면서-일관된-코드-유지하기)
 ### K004 김근범
 * [키 관리](https://github.com/boostcampwm2023/and08-meetmeet/wiki/키-관리)
 * [책임 분리에 관하여](https://github.com/boostcampwm2023/and08-meetmeet/wiki/책임-분리에-관하여)
@@ -64,7 +66,7 @@
 ### Android
 * [헤더를 동적으로 넣는 방법](https://github.com/boostcampwm2023/and08-meetmeet/wiki/%ED%97%A4%EB%8D%94%EB%A5%BC-%EB%8F%99%EC%A0%81%EC%9C%BC%EB%A1%9C-%EB%84%A3%EB%8A%94-%EB%B0%A9%EB%B2%95)
 * [핸드폰이 다시 켜져도 알림을 받는 방법](https://github.com/boostcampwm2023/and08-meetmeet/wiki/핸드폰이-다시-켜져도-알림받는-방법)
-* [빠르게 개발하면서 일관된 코드 유지하기](https://github.com/boostcampwm2023/and08-meetmeet/wiki/빠르게-개발하면서-일관된-코드-유지하기)
+
 
 ### K004 김근범
 * [SafeArgs argument를 지정하여도 action 함수에 인자로 넣지 못하는 오류 해결 과정](https://github.com/boostcampwm2023/and08-meetmeet/wiki/SafeArgs-argument%EB%A5%BC-%EC%A7%80%EC%A0%95%ED%95%98%EC%97%AC%EB%8F%84-action-%ED%95%A8%EC%88%98%EC%97%90-%EC%9D%B8%EC%9E%90%EB%A1%9C-%EB%84%A3%EC%A7%80-%EB%AA%BB%ED%95%98%EB%8A%94-%EC%98%A4%EB%A5%98-%ED%95%B4%EA%B2%B0-%EA%B3%BC%EC%A0%95)
