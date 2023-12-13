@@ -11,7 +11,7 @@
 
 |달력|팔로우|일정초대|알림|피드|
 |:---:|:---:|:---:|:---:|:---:|
-|![일정추가 및 알림](https://github.com/boostcampwm2023/and08-meetmeet/assets/97400357/8336fca3-03aa-47cf-ae59-268aef2d7302)|![follow](https://github.com/boostcampwm2023/and08-meetmeet/assets/97400357/bf22c572-a0a5-4c6b-84d6-a28df9980d4d)|![Untitled](https://github.com/boostcampwm2023/and08-meetmeet/assets/97400357/92d685c7-8da5-4de4-bfe0-6b11260ac884)|![vllo](https://github.com/boostcampwm2023/and08-meetmeet/assets/97400357/2892e3b0-33f5-4462-b9ff-3eb61fb84735)|![feed_create-speed](https://github.com/boostcampwm2023/and08-meetmeet/assets/97400357/960fed3c-8a8e-4886-bc59-a3622a1e6b91)|
+|<img height=400 width=880 src="https://github.com/boostcampwm2023/and08-meetmeet/assets/97400357/8336fca3-03aa-47cf-ae59-268aef2d7302"/>|<img height=400 width=880 src="https://github.com/boostcampwm2023/and08-meetmeet/assets/97400357/bf22c572-a0a5-4c6b-84d6-a28df9980d4d"/>|<img height=400 width=880 src="https://github.com/boostcampwm2023/and08-meetmeet/assets/97400357/92d685c7-8da5-4de4-bfe0-6b11260ac884"/>|<img height=400 width=880 src="https://github.com/boostcampwm2023/and08-meetmeet/assets/97400357/2892e3b0-33f5-4462-b9ff-3eb61fb84735"/>|<img height=400 width=880 src="https://github.com/boostcampwm2023/and08-meetmeet/assets/97400357/960fed3c-8a8e-4886-bc59-a3622a1e6b91"/>|
 
 </div>
 
