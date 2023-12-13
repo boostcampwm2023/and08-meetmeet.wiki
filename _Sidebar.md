@@ -84,30 +84,36 @@
 
 # 📋회의록
 
-## 스크럼 회의
-- [Week1 - Day01](https://github.com/boostcampwm2023/and08-meetmeet/wiki/Week1-%E2%80%90-Day01)
-- [Week1 - Day02](https://github.com/boostcampwm2023/and08-meetmeet/wiki/Week1-%E2%80%90-Day02)
-- [Week1 - Day03](https://github.com/boostcampwm2023/and08-meetmeet/wiki/Week1-%E2%80%90-Day03)
-- [Week1 - Day04](https://github.com/boostcampwm2023/and08-meetmeet/wiki/Week1-%E2%80%90-Day04)
-- [Week2 - Day01](https://github.com/boostcampwm2023/and08-meetmeet/wiki/Week2-%E2%80%90-Day01)
-- [Week2 - Day02](https://github.com/boostcampwm2023/and08-meetmeet/wiki/Week2-%E2%80%90-Day02)
-- [Week2 - Day03](https://github.com/boostcampwm2023/and08-meetmeet/wiki/Week2-%E2%80%90-Day03)
-- [Week2 - Day04](https://github.com/boostcampwm2023/and08-meetmeet/wiki/Week2-%E2%80%90-Day04)
-- [Week3 - Day01](https://github.com/boostcampwm2023/and08-meetmeet/wiki/Week3-%E2%80%90-Day01)
-- [Week3 - Day02](https://github.com/boostcampwm2023/and08-meetmeet/wiki/Week3-%E2%80%90-Day02)
-- [Week3 - Day03](https://github.com/boostcampwm2023/and08-meetmeet/wiki/Week3-%E2%80%90-Day03)
-- [Week3 - Day04](https://github.com/boostcampwm2023/and08-meetmeet/wiki/Week3-%E2%80%90-Day04)
-- [Week4 - Day01](https://github.com/boostcampwm2023/and08-meetmeet/wiki/Week4%E2%80%90Day01)
-- [Week4 - Day02](https://github.com/boostcampwm2023/and08-meetmeet/wiki/Week4%E2%80%90Day02)
-- [Week4 - Day03](https://github.com/boostcampwm2023/and08-meetmeet/wiki/Week4-%E2%80%90-Day03)
-- [Week4 - Day04](https://github.com/boostcampwm2023/and08-meetmeet/wiki/Week4-%E2%80%90-Day04)
-- [Week4 - Day05](https://github.com/boostcampwm2023/and08-meetmeet/wiki/Week4-%E2%80%90-Day05)
-- [Week5 - Day01](https://github.com/boostcampwm2023/and08-meetmeet/wiki/Week5-%E2%80%90-Day01)
-- [Week5 - Day02](https://github.com/boostcampwm2023/and08-meetmeet/wiki/Week5-%E2%80%90-Day02)
-- [Week5 - Day03](https://github.com/boostcampwm2023/and08-meetmeet/wiki/Week5-%E2%80%90-Day03)
-- [Week5 - Day04](https://github.com/boostcampwm2023/and08-meetmeet/wiki/Week5-%E2%80%90-Day04)
-- [Week6 - Day01](https://github.com/boostcampwm2023/and08-meetmeet/wiki/Week6-%E2%80%90-Day01)
-- [Week6 - Day02](https://github.com/boostcampwm2023/and08-meetmeet/wiki/Week6-%E2%80%90-Day02)
+<details>
+<summary><h2>스크럼 회의</h2></summary>
+<div>
+<ul>
+  <li><a href="https://github.com/boostcampwm2023/and08-meetmeet/wiki/Week1-%E2%80%90-Day01">Week1 - Day01</a></li>
+  <li><a href="https://github.com/boostcampwm2023/and08-meetmeet/wiki/Week1-%E2%80%90-Day02">Week1 - Day02</a></li>
+  <li><a href="https://github.com/boostcampwm2023/and08-meetmeet/wiki/Week1-%E2%80%90-Day03">Week1 - Day03</a></li>
+  <li><a href="https://github.com/boostcampwm2023/and08-meetmeet/wiki/Week1-%E2%80%90-Day04">Week1 - Day04</a></li>
+  <li><a href="https://github.com/boostcampwm2023/and08-meetmeet/wiki/Week2-%E2%80%90-Day01">Week2 - Day01</a></li>
+  <li><a href="https://github.com/boostcampwm2023/and08-meetmeet/wiki/Week2-%E2%80%90-Day02">Week2 - Day02</a></li>
+  <li><a href="https://github.com/boostcampwm2023/and08-meetmeet/wiki/Week2-%E2%80%90-Day03">Week2 - Day03</a></li>
+  <li><a href="https://github.com/boostcampwm2023/and08-meetmeet/wiki/Week2-%E2%80%90-Day04">Week2 - Day04</a></li>
+  <li><a href="https://github.com/boostcampwm2023/and08-meetmeet/wiki/Week3-%E2%80%90-Day01">Week3 - Day01</a></li>
+  <li><a href="https://github.com/boostcampwm2023/and08-meetmeet/wiki/Week3-%E2%80%90-Day02">Week3 - Day02</a></li>
+  <li><a href="https://github.com/boostcampwm2023/and08-meetmeet/wiki/Week3-%E2%80%90-Day03">Week3 - Day03</a></li>
+  <li><a href="https://github.com/boostcampwm2023/and08-meetmeet/wiki/Week3-%E2%80%90-Day04">Week3 - Day04</a></li>
+  <li><a href="https://github.com/boostcampwm2023/and08-meetmeet/wiki/Week4%E2%80%90Day01">Week4 - Day01</a></li>
+  <li><a href="https://github.com/boostcampwm2023/and08-meetmeet/wiki/Week4%E2%80%90Day02">Week4 - Day02</a></li>
+  <li><a href="https://github.com/boostcampwm2023/and08-meetmeet/wiki/Week4-%E2%80%90-Day03">Week4 - Day03</a></li>
+  <li><a href="https://github.com/boostcampwm2023/and08-meetmeet/wiki/Week4-%E2%80%90-Day04">Week4 - Day04</a></li>
+  <li><a href="https://github.com/boostcampwm2023/and08-meetmeet/wiki/Week4-%E2%80%90-Day05">Week4 - Day05</a></li>
+  <li><a href="https://github.com/boostcampwm2023/and08-meetmeet/wiki/Week5-%E2%80%90-Day01">Week5 - Day01</a></li>
+  <li><a href="https://github.com/boostcampwm2023/and08-meetmeet/wiki/Week5-%E2%80%90-Day02">Week5 - Day02</a></li>
+  <li><a href="https://github.com/boostcampwm2023/and08-meetmeet/wiki/Week5-%E2%80%90-Day03">Week5 - Day03</a></li>
+  <li><a href="https://github.com/boostcampwm2023/and08-meetmeet/wiki/Week5-%E2%80%90-Day04">Week5 - Day04</a></li>
+  <li><a href="https://github.com/boostcampwm2023/and08-meetmeet/wiki/Week6-%E2%80%90-Day01">Week6 - Day01</a></li>
+  <li><a href="https://github.com/boostcampwm2023/and08-meetmeet/wiki/Week6-%E2%80%90-Day02">Week6 - Day02</a></li>
+</ul>
+</div>
+</details>
 
 ## 스프린트 회의
 - [2주차 스프린트 회의](https://github.com/boostcampwm2023/and08-meetmeet/wiki/2주차-스프린트-회의)
