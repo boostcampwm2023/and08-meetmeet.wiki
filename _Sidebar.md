@@ -74,6 +74,7 @@
 
 ### K032 이해림
 * [Room과 Flow](https://github.com/boostcampwm2023/and08-meetmeet/wiki/Room%EA%B3%BC-Flow)
+* [Time Zone 대응](https://github.com/boostcampwm2023/and08-meetmeet/wiki/Time-Zone-%EB%8C%80%EC%9D%91)
 
 ### J153 차세찬
 
