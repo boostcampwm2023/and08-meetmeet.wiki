@@ -21,6 +21,7 @@ data class EventBar(
 ```
 
 달력의 날짜마다 event bar 리스트를 할당하고, 각 이벤트 바는 아래 그림과 같이 isStart와 isEnd를 기준으로 그려지는 모양이 달라지도록 한다. 
+<img height=300 src="https://github.com/boostcampwm2023/and08-meetmeet/assets/83488485/f2992543-7086-4848-8b27-789561c7e91e"/>
 
 이렇게 설정한 후 각 날짜의 이벤트 바 순서만 적절히 배치한다면, recycler view만을 사용해서 여러날에 걸친 일정을 표시할 수 있게 되는 것이다..!
 
