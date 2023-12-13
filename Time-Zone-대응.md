@@ -24,7 +24,6 @@ lifecycleScope.launch {
  그런데 생성된 date picker의 시작일이 원하는 날짜보다 계속 하루가 이른 문제가 발생했다..
 
 <img width="300" alt="1" src="https://github.com/boostcampwm2023/and08-meetmeet/assets/83488485/69d8cbf9-e37e-4b3b-ade6-4d8ed7a4577b">
-<br/>
 <img width="300" alt="2" src="https://github.com/boostcampwm2023/and08-meetmeet/assets/83488485/c319bfb6-8de2-469e-ba1e-4bf2ad7770bb">
 
 원하는 날짜는 12월 5일인데 12월 4일로 나타난다..
@@ -32,7 +31,6 @@ lifecycleScope.launch {
 date picker로 선택한 날짜가 반영될 때도 마찬가지 였다.
 
 <img width="300" alt="3" src="https://github.com/boostcampwm2023/and08-meetmeet/assets/83488485/07019c9e-88fd-417b-9a6b-c56aebc58d96">
-<br/>
 <img width="300" alt="4" src="https://github.com/boostcampwm2023/and08-meetmeet/assets/83488485/9f29ec84-5fed-46a2-8037-af7487d89b73">
 
 date picker로 선택된 시간이 원하는 시간보다 9시간 느린 것이다.. 이건 왜일까?
