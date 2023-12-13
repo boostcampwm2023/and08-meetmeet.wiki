@@ -67,6 +67,7 @@
 ### K016 박찬민
 
 ### K032 이해림
+* [Room과 Flow](https://github.com/boostcampwm2023/and08-meetmeet/wiki/Room%EA%B3%BC-Flow)
 
 ### J153 차세찬
 
