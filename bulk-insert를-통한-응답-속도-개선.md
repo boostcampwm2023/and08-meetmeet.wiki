@@ -158,7 +158,7 @@ async createDetailBulk(createScheduleDto: CreateScheduleDto, count: number) {
     await this.eventRepository.save(events);
     ```
     
-    ![image](https://github.com/boostcampwm2023/and08-meetmeet/assets/79151181/aac4a056-efb3-410f-b09e-84bc6b4de4c4)
+    <img src="https://github.com/boostcampwm2023/and08-meetmeet/assets/79151181/aac4a056-efb3-410f-b09e-84bc6b4de4c4" width=500>
     
     ### Promise.all
     
@@ -173,7 +173,7 @@ async createDetailBulk(createScheduleDto: CreateScheduleDto, count: number) {
     ```
     
     
-    ![image](https://github.com/boostcampwm2023/and08-meetmeet/assets/79151181/7cde9e93-c164-4b3b-8c6f-b3b06f57e5a5)
+    <img src="https://github.com/boostcampwm2023/and08-meetmeet/assets/79151181/7cde9e93-c164-4b3b-8c6f-b3b06f57e5a5" width=500>
 
     
     ### insert
@@ -188,7 +188,7 @@ async createDetailBulk(createScheduleDto: CreateScheduleDto, count: number) {
     });
     ```
     
-    ![image](https://github.com/boostcampwm2023/and08-meetmeet/assets/79151181/a737843a-c4ae-49be-a004-12df45d2e9e3)
+    <img src="https://github.com/boostcampwm2023/and08-meetmeet/assets/79151181/a737843a-c4ae-49be-a004-12df45d2e9e3" width=500>
     
     ### 결과
     
