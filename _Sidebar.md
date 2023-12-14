@@ -61,7 +61,7 @@
 ### K032 이해림
 
 ### J153 차세찬
-
+* [Postman으로 방해받지않고 개발하기](https://github.com/boostcampwm2023/and08-meetmeet/wiki/Postman%EC%9C%BC%EB%A1%9C-%EB%B0%A9%ED%95%B4%EB%B0%9B%EC%A7%80%EC%95%8A%EA%B3%A0-%EA%B0%9C%EB%B0%9C%ED%95%98%EA%B8%B0)
 ### J156 최다정
 
 # 💡트러블슈팅
