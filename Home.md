@@ -1,6 +1,7 @@
 # 📆 MeetMeet
 <div align="center">
-<div><img src="https://github.com/boostcampwm2023/and08-meetmeet/assets/97400357/d8822a21-154a-4acd-9ee4-73833f772a76"></div>
+<div><img height=200 src="https://github.com/boostcampwm2023/and08-meetmeet/assets/59364681/63c22391-34f3-4092-932f-303b92551610"></div>
+
 <div>밋밋한 일상을 <strong>MeetMeet</strong>으로 📅</div>
 
 </div>
