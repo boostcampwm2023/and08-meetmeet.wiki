@@ -68,7 +68,7 @@
 
 ### Android
 * [헤더를 동적으로 넣는 방법](https://github.com/boostcampwm2023/and08-meetmeet/wiki/%ED%97%A4%EB%8D%94%EB%A5%BC-%EB%8F%99%EC%A0%81%EC%9C%BC%EB%A1%9C-%EB%84%A3%EB%8A%94-%EB%B0%A9%EB%B2%95)
-* [핸드폰이 다시 켜져도 알림을 받는 방법](https://github.com/boostcampwm2023/and08-meetmeet/wiki/핸드폰이-다시-켜져도-알림받는-방법)
+* [일정 알림을 놓치지 않고 받는 법](https://github.com/boostcampwm2023/and08-meetmeet/wiki/일정-알림을-놓치지-않고-받는-법)
 * [Firebase Cloud Messaging](https://github.com/boostcampwm2023/and08-meetmeet/wiki/Firebase-Cloud-Messaging)
 
 ### K004 김근범
