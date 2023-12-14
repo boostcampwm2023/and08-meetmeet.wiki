@@ -64,8 +64,8 @@
 * [Postman으로 방해받지않고 개발하기](https://github.com/boostcampwm2023/and08-meetmeet/wiki/Postman%EC%9C%BC%EB%A1%9C-%EB%B0%A9%ED%95%B4%EB%B0%9B%EC%A7%80%EC%95%8A%EA%B3%A0-%EA%B0%9C%EB%B0%9C%ED%95%98%EA%B8%B0)
 ### J156 최다정
 * [bulk insert를 통한 응답 속도 개선](https://github.com/boostcampwm2023/and08-meetmeet/wiki/bulk-insert%EB%A5%BC-%ED%86%B5%ED%95%9C-%EC%9D%91%EB%8B%B5-%EC%86%8D%EB%8F%84-%EA%B0%9C%EC%84%A0)
-* [TypeORM config 설정](boostcampwm2023/and08-meetmeet/wiki/TypeORM-config-설정-(--typeorm‐naming‐strategies))
-
+* [TypeORM config 설정](https://github.com/boostcampwm2023/and08-meetmeet/wiki/TypeORM-config-설정-(--typeorm‐naming‐strategies))
+* [험난한 ERD 그리기](https://github.com/boostcampwm2023/and08-meetmeet/wiki/험난한-ERD-그리기)
 # 💡트러블슈팅
 
 ### Android
