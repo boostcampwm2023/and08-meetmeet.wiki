@@ -84,6 +84,7 @@
 ### J153 차세찬
 
 ### J156 최다정
+* [object storage에 이미지 업로드](https://github.com/boostcampwm2023/and08-meetmeet/wiki/object-storage에-이미지-업로드하기)
 
 # 📋회의록
 
