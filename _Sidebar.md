@@ -72,6 +72,7 @@
 * [헤더를 동적으로 넣는 방법](https://github.com/boostcampwm2023/and08-meetmeet/wiki/%ED%97%A4%EB%8D%94%EB%A5%BC-%EB%8F%99%EC%A0%81%EC%9C%BC%EB%A1%9C-%EB%84%A3%EB%8A%94-%EB%B0%A9%EB%B2%95)
 * [일정 알림을 놓치지 않고 받는 법](https://github.com/boostcampwm2023/and08-meetmeet/wiki/일정-알림을-놓치지-않고-받는-법)
 * [Firebase Cloud Messaging](https://github.com/boostcampwm2023/and08-meetmeet/wiki/Firebase-Cloud-Messaging)
+* [버튼 연속 클릭 문제(다중 터치 : throttleFirst)](https://github.com/boostcampwm2023/and08-meetmeet/wiki/%EB%B2%84%ED%8A%BC-%EC%97%B0%EC%86%8D-%ED%81%B4%EB%A6%AD-%EB%AC%B8%EC%A0%9C(%EB%8B%A4%EC%A4%91-%ED%84%B0%EC%B9%98-:-throttleFirst))
 
 ### K004 김근범
 * [SafeArgs argument를 지정하여도 action 함수에 인자로 넣지 못하는 오류 해결 과정](https://github.com/boostcampwm2023/and08-meetmeet/wiki/SafeArgs-argument%EB%A5%BC-%EC%A7%80%EC%A0%95%ED%95%98%EC%97%AC%EB%8F%84-action-%ED%95%A8%EC%88%98%EC%97%90-%EC%9D%B8%EC%9E%90%EB%A1%9C-%EB%84%A3%EC%A7%80-%EB%AA%BB%ED%95%98%EB%8A%94-%EC%98%A4%EB%A5%98-%ED%95%B4%EA%B2%B0-%EA%B3%BC%EC%A0%95)
