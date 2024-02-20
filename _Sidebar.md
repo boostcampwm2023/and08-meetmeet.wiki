@@ -58,6 +58,7 @@
 * [뷰모델이 얼마나 알고 있어야 할까?](https://github.com/boostcampwm2023/and08-meetmeet/wiki/뷰모델이-얼마나-알고-있어야-할까%3F)
 ### K016 박찬민
 * [Fragment 재사용](https://github.com/boostcampwm2023/and08-meetmeet/wiki/Fragment-재사용)
+* [Firebase App Distribution을 통한 CD 구축](https://github.com/boostcampwm2023/and08-meetmeet/wiki/Firebase-App-Distribution%EC%9D%84-%ED%86%B5%ED%95%9C-CD-%EA%B5%AC%EC%B6%95)
 ### K032 이해림
 
 ### J153 차세찬
